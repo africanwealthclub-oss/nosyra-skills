@@ -1,0 +1,24 @@
+name: browser_lead_extraction
+title: Browser lead extraction
+description: Extract business leads from search results pages with a browser scraper and deliver one CSV per search term.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:444e91fb-f1ce-42d5-a743-28d4ea0b50b8
+  - message:fe69194d-0732-4743-a067-329dc8972194
+  - message:b5febb56-1c13-4cc3-9337-30f91f73e155
+  - message:ca560534-4fdb-4871-a4cd-a488433220e4
+  - message:c1f05c24-cdae-437b-9cab-8b614d841a94
+  - message:assistant-msg-e1740be0-9f4e-670e-a5e8-36c20abdb166
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next lead extraction batch the agent verifies scraper visibility before starting, stays on the same results page, scrapes all pages before any download, delivers CSVs without manual substitution, and the user does not need to repeat method corrections.
+    window_days: 14
+  needs_review: false
+  rationale: 'Batch 2 lead extraction shows a repeated method failure. The user corrected the agent at least ten times in one session to use Instant Data Scraper in Chrome on the same Google results page, click Next through all pages, scrape all leads before downloading any CSV, and do extraction only, with handles message:444e91fb-f1ce-42d5-a743-28d4ea0b50b8, message:fe69194d-0732-4743-a067-329dc8972194, message:b5febb56-1c13-4cc3-9337-30f91f73e155, message:ca560534-4fdb-4871-a4cd-a488433220e4 and message:c1f05c24-cdae-437b-9cab-8b614d841a94. The agent stalled on page 1, then finished by manual paging instead of the scraper workflow and delivered 1321 collected leads with no CSVs, admitting the scraper panel was never visible in its browser session in message:assistant-msg-e1740be0-9f4e-670e-a5e8-36c20abdb166. Skill search found no existing skill for browser lead extraction, and connector search found no Instant Data Scraper connector. The new skill adds the missing mechanism: verify scraper visibility before starting a batch, stop and report at once if it is not visible, stay on the same page with Next paging, scrape all pages before download, and never substitute manual paging without user agreement. This is qualified to the user named method and does not make one tool universal.'
+  review_after: 2026-12-16T09:31:49.251674+00:00
+  reviewed_at: 2026-12-02T09:31:49.251674+00:00
+  run_id: sirun_ce5aab56dbeb491ca2b964bf49d13504
