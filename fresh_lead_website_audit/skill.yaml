@@ -1,0 +1,51 @@
+name: fresh_lead_website_audit
+title: Fresh lead website audit
+description: Verify business lead websites from scratch and audit them before pitching so only real, serious problems reach the user.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 391beef3
+  - 285de332
+  - 57d2d1f0
+  - cdb3f43b
+  - 34cb31ba
+  - 503e54a3
+  - 731ab893
+  - caf51c53
+  - 594da384
+  - 4f7605b5
+  - d90a8731
+  - e8e9cd8f
+  - 27fbac73
+  - d6070f4d
+  - 128c6fee
+  - 5f31915f
+  - 838df716
+  - a17b19d0
+  - 23ae2ee3
+  - ff9c7344
+  - 24d88208
+  - e79cd0b4
+  - 309667c7
+  - 545316df
+  - dca1d8e0
+  - 9de6d4ea
+  - 55e85808
+  - 26b2e2f3
+  - a98e7e48
+  - 433997d1
+  - 5e701229
+  - 52cea717
+  - runtime-child:6097896e-5f6a-551f-80c7-393c032495ea
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next lead website audit batch the agent verifies each site live with name and phone or address matched on the site itself, waits after loading, checks detail and contact pages, skips leads with no serious problem, and the user does not need to repeat the audit rules.
+    window_days: 14
+  needs_review: false
+  rationale: Kenya and Ghana lead work in this window repeatedly failed on audit accuracy. Workbook claims proved wrong in both directions, with 301 of 332 Kenya leads confirmed no website and 13 website leads found after fresh checks, and Ghana fresh checks splitting 340 claimed website leads into 159 confirmed, 79 possible, 67 no website and 35 not real estate. The agent also judged from loading states, checked homepages only, trusted text fetches over the live browser, missed contact page emails, and pitched problems that were gone or not serious, prompting repeated user rules to research fresh, wait five to ten seconds, check header tabs and detail pages, check the contact page, skip leads with no serious problem, and browser validate before pitching. Skill search found no existing skill for this method and connector search found no lead verification connector, so a new managed skill adds the missing mechanism without duplicating browser_lead_extraction, which covers scraper extraction only.
+  review_after: 2026-12-17T09:30:37.640688+00:00
+  reviewed_at: 2026-12-03T09:30:37.640688+00:00
+  run_id: sirun_c645803278c2461ca97652e4c71874ea
